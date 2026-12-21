@@ -7,7 +7,7 @@
   <meta name="description" content="Mondal Book House — Medical Book Store at Mohunbagan Ave, B-Zone, Durgapur, West Bengal 713205 (H8FM+V5). Pure Rust + WASM interactive medical book checklist." />
   <meta property="og:title" content="Mondal Book House — Medical Book Store, Durgapur" />
   <meta property="og:description" content="Mohunbagan Ave, B-Zone, Durgapur, West Bengal 713205 · Phone: 094746 40205 — Pure Rust + WASM interactive reading list." />
-  <meta property="og:image" content="https://cyberia-org.github.io/mondal-book-house/assets/bookstore-hero.jpg" />
+  <meta property="og:image" content="https://cyberia-org.github.io/mondal-book-house/assets/store-960.jpg" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -58,16 +58,18 @@
         <picture>
           <img
             id="hero-img"
-            src="assets/bookstore-hero.jpg"
-            alt="Editorial illustration of Mondal Book House medical and academic bookstore in B-Zone, Durgapur"
-            width="1344"
-            height="756"
+            src="assets/store-960.jpg"
+            srcset="assets/store-480.jpg 480w, assets/store-960.jpg 960w, assets/store-1600.jpg 1600w"
+            sizes="(max-width: 860px) 92vw, (max-width: 1280px) 46vw, 540px"
+            alt="Mondal Book House interior shelves stocked with medical textbooks in B-Zone, Durgapur"
+            width="1600"
+            height="900"
             decoding="async"
             fetchpriority="high"
           />
         </picture>
         <figcaption class="hero-caption">
-          <span>Editorial Illustration · Medical &amp; Academic Books</span>
+          <span>Mondal Book House · Medical &amp; Academic Books</span>
           <span class="caption-loc">B-Zone, Durgapur 713205</span>
         </figcaption>
       </figure>
@@ -94,7 +96,7 @@
       </div>
 
       <div id="book-grid" class="book-grid" aria-live="polite"></div>
-      <p class="disclaimer">Note: Store name, category, address, Plus Code, and phone are from the verified Google Maps listing; hero artwork and subject cards above are editorial/sample representations.</p>
+      <p class="disclaimer">Note: Store name, category, address, Plus Code, phone, and interior photo are from the verified Google Maps listing; subject cards above are sample catalog categories.</p>
     </section>
 
     <section id="location" class="section" aria-labelledby="location-title">

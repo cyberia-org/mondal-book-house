@@ -8,7 +8,7 @@ pub const ADDRESS: &str = "Mohunbagan Ave, B-Zone, Durgapur, West Bengal 713205"
 pub const PLUS_CODE: &str = "H8FM+V5 Durgapur, West Bengal";
 pub const PHONE: &str = "094746 40205";
 pub const MAPS_URL: &str = "https://maps.app.goo.gl/xEsZJGU9Mqa4c4Bx5?g_st=ac";
-pub const HERO_IMAGE: &str = "assets/bookstore-hero.jpg";
+pub const HERO_IMAGE: &str = "assets/store-960.jpg";
 
 pub const CATEGORIES: &[&str] = &[
     "All",
@@ -224,7 +224,7 @@ mod tests {
         assert!(meta.contains("Mondal Book House"));
         assert!(meta.contains("094746 40205"));
         assert!(meta.contains("H8FM+V5"));
-        assert!(meta.contains("assets/bookstore-hero.jpg"));
+        assert!(meta.contains("assets/store-960.jpg"));
         assert!(ADDRESS.contains("Mohunbagan Ave") && ADDRESS.contains("713205"));
         assert!(MAPS_URL.starts_with("https://maps.app.goo.gl/"));
     }
