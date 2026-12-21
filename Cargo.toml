@@ -1,0 +1,6 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/bookhouse-core",
+    "crates/bookhouse-wasm",
+]

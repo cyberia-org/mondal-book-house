@@ -1,0 +1,16 @@
+[package]
+name = "bookhouse-wasm"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "WebAssembly bindings for Mondal Book House landing page"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+bookhouse-core = { path = "../bookhouse-core" }
+wasm-bindgen = "0.2"
+
+[package.metadata.wasm-pack.profile.release]
+wasm-opt = false

@@ -1,0 +1,6 @@
+[package]
+name = "bookhouse-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Core medical book catalog, reading list, and listing metadata for Mondal Book House"
