@@ -44,3 +44,36 @@
 | COCOMO II.2000 — Nominal | 0.874 | 2.54 | 385.4 | 4.93 | 0.51 | **$28,522** | **24,24,370** |
 | COCOMO II.2000 — Classical Calibrated | 0.874 | 1.20 | 182.0 | 3.89 | 0.31 | **$13,471** | **11,45,030** |
 | **COCOMO II.2000 — AI-Tools Calibrated** | **0.874** | **0.54** | **81.9** | **3.01** | **0.18** | **$6,058** | **5,14,936** |
+
+<!-- BEGIN_BRAIN_DATA_ADDENDUM -->
+
+---
+
+## Antigravity Brain Data & AI Session Telemetry (`COCOMO II.2000 AI-Tools Calibrated Addendum`)
+
+> Measured from `/home/userland/.gemini/antigravity-cli/brain` across **3** attributed AI session(s) and enriched via `gh` for `cyberia-org/mondal-book-house`.
+
+| Metric | Value |
+| :--- | ---: |
+| **GitHub Repository (`gh`)** | [`cyberia-org/mondal-book-house`](https://github.com/cyberia-org/mondal-book-house) (Public, `1,426 KB` on GitHub) |
+| **Primary Language (`gh`)** | `HTML` |
+| **Attributed AI Sessions** | **3** |
+| **Deduplicated Brain Data** | **2.88 MB** (`2,947.2 KB`) |
+| **Raw Brain On-Disk Footprint** | 3.73 MB (`3,821.2 KB`) |
+| **Estimated AI Tokens (`chars / 4`)** | **19,135** tokens |
+| **Recorded Tool Calls** | 0 |
+| **Brain Density (`KB / Code SLOC`)** | `3.49 KB/SLOC` (`22.7 tokens/SLOC`) |
+| **Brain-to-GitHub Repo Size Ratio** | `2.07x` |
+| **COCOMO II.2000 AI-Tools Calibrated Cost** | **$5,778** (`4,91,163 INR`, `0.51 PM`) |
+| **Brain-Weighted Pro LLM Allocation (3.38% share)** | **$12** (`1,015 INR`) |
+
+### Brain Data Category Breakdown (Deduplicated)
+
+| Brain Category | Size (KB) | Size (MB) | Share |
+| :--- | ---: | ---: | ---: |
+| Transcripts (`transcript_full.jsonl`) | 171.6 KB | 0.17 MB | 5.8% |
+| Steps, Tasks & Messages | 108.2 KB | 0.11 MB | 3.7% |
+| Scratch Scripts (`scratch/`) | 894.1 KB | 0.87 MB | 30.3% |
+| Artifacts & Media (`.md`, `.png`, `.jpg`) | 1,773.3 KB | 1.73 MB | 60.2% |
+
+<!-- END_BRAIN_DATA_ADDENDUM -->
