@@ -1,0 +1,17 @@
+{
+  "name": "bookhouse-wasm",
+  "type": "module",
+  "description": "WebAssembly bindings for Mondal Book House landing page",
+  "version": "0.1.0",
+  "license": "MIT",
+  "files": [
+    "bookhouse_wasm_bg.wasm",
+    "bookhouse_wasm.js",
+    "bookhouse_wasm.d.ts"
+  ],
+  "main": "bookhouse_wasm.js",
+  "types": "bookhouse_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
